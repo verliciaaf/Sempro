@@ -271,7 +271,7 @@ img {
 }
 
 .chapter-header h2 {
-  font-family: var(--font-serif);
+  font-family: Georgia, serif;
   font-size: clamp(1.65rem, 3.2vw, 2.4rem);
   line-height: 1.2;
   margin: 0 0 0.75rem;
